@@ -22,6 +22,13 @@ Adversarial voice sparring simulator for technical interviews, investor pitches,
 
 [Live demo](https://maspar.vercel.app)
 
+### [MaPact](https://github.com/Melon-cyber/mapact)
+*TypeScript 6 · Next.js 16 · Gemini · Vitest (114 tests)*
+
+Deterministic student burnout simulator and sleep-safe study planner (< 0.5 ms local simulation). Models cumulative sleep debt and forgetting curves, proves impossible schedules via deadline-prefix math, pairs guarded Gemini triage with offline fallback, and exports RFC 5545 .ics calendars.
+
+[Live app](https://mapact-study.vercel.app)
+
 ### Local-first Android suite
 *Kotlin · Jetpack Compose · offline-first (zero ads, zero accounts, zero servers)*
 
