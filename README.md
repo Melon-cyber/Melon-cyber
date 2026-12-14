@@ -27,7 +27,7 @@ Adversarial voice sparring simulator for technical interviews, investor pitches,
 
 Deterministic student burnout simulator and sleep-safe study planner (< 0.5 ms local simulation). Models cumulative sleep debt and forgetting curves, proves impossible schedules via deadline-prefix math, pairs guarded Gemini triage with offline fallback, and exports RFC 5545 .ics calendars.
 
-[Live app](https://mapact-study.vercel.app)
+[Live app](https://mapact-study.vercel.app) · [66-sec demo](https://www.youtube.com/watch?v=kcopvWOhuVw)
 
 ### Local-first Android suite
 *Kotlin · Jetpack Compose · offline-first (zero ads, zero accounts, zero servers)*
